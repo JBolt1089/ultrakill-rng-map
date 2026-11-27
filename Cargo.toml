@@ -1,0 +1,10 @@
+[package]
+name = "ultrakill-rng-map"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.37.0", features = ["default", "__screenshot"] }
+egui_extras = { version = "0.37.0", features = ["default", "image"] }
+rand = "0.10.4"
+rfd = "0.18.0"
